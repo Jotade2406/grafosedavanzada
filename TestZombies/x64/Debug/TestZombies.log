@@ -1,0 +1,7 @@
+﻿  TestZombies.cpp
+D:\MVSC Projects\TestZombies\TestZombies\TestZombies.cpp(598,20): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+D:\MVSC Projects\TestZombies\TestZombies\TestZombies.cpp(629,11): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+D:\MVSC Projects\TestZombies\TestZombies\TestZombies.cpp(703,11): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+D:\MVSC Projects\TestZombies\TestZombies\TestZombies.cpp(841,20): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+D:\MVSC Projects\TestZombies\TestZombies\TestZombies.cpp(901,20): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+  TestZombies.vcxproj -> D:\MVSC Projects\TestZombies\x64\Debug\TestZombies.exe
